@@ -4,7 +4,7 @@ use Illuminate\Support\Facades\Route;
 
 // FlyNode live test page: which branch this is and which PHP extensions are loaded.
 Route::get("/", fn () => response()->json([
-    "page" => "MAIN-2",
+    "page" => "MAIN-3",
     "php" => PHP_VERSION,
     "gmp" => extension_loaded("gmp"),
     "bcmath" => extension_loaded("bcmath"),
